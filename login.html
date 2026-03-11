@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Login</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#141e30,#243b55);
+}
+
+.box{
+background:white;
+padding:50px 60px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+text-align:center;
+width:350px;
+}
+
+h2{
+margin-bottom:30px;
+color:#333;
+}
+
+label{
+display:block;
+text-align:left;
+margin-top:10px;
+color:#444;
+font-weight:bold;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-top:6px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:16px;
+}
+
+input:focus{
+outline:none;
+border:1px solid #007BFF;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#007BFF;
+color:white;
+font-size:16px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#0056b3;
+transform:scale(1.03);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Family Login</h2>
+
+<label>Name</label>
+<input type="text" id="name" placeholder="Enter your name">
+
+<label>Password</label>
+<input type="password" id="pass" placeholder="Enter password">
+
+<button onclick="login()">Enter</button>
+
+</div>
+
+<script>
+
+function login(){
+
+var name=document.getElementById("name").value;
+var pass=document.getElementById("pass").value;
+
+if(name=="Moiz Rauf Khan" && pass=="8828"){
+window.location="moiz.html";
+}
+
+else if(name=="Kashaf Rasheed" && pass=="883"){
+window.location="kashaf.html";
+}
+
+else if(name=="Shahzar Rasheed" && pass=="8811"){
+window.location="shahzar.html";
+}
+
+else{
+alert("Wrong Name or Password");
+}
+
+}
+
+</script>
+
+</body>
+</html>
